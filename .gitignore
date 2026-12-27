@@ -1,1 +1,65 @@
 
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Credentials and private keys
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+credentials/
+
+# Application runtime data
+data/*
+!data/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backups
+*.bak
+*.backup
+*.dump
+*.sql.gz
+backups/
+
+# Certificates and generated TLS material
+certs/
+ssl/
+
+# Docker overrides containing local settings
+docker-compose.override.yml
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and build artifacts
+.cache/
+
